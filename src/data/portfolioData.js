@@ -164,6 +164,7 @@ export const EXPERIENCES = [
   // Work Experience
   {
     id: 'tbs',
+    slug: 'tbs',
     category: 'Work',
     role: 'Campus Delegate',
     organization: 'The Business Standard',
@@ -171,12 +172,26 @@ export const EXPERIENCES = [
     logo: '/picture/logo-tbs.jpg',
     logoAlt: 'The Business Standard Logo',
     darkLogo: true,
+    about:
+      'The Business Standard (TBS) is one of Bangladesh’s leading English-language daily newspapers and digital newsrooms, covering business, economy, technology, education, and national developments.',
     bullets: [
       'Covered and reported campus events, student initiatives, and local developments from BUET and the surrounding area for national publication.',
+    ],
+    events: [
+      {
+        id: 'tbs-campus-reporting',
+        title: 'BUET Campus & Student Innovation Coverage',
+        date: 'Oct 2026 – Present',
+        venue: 'BUET & Dhaka',
+        summary:
+          'Field reporting and feature coverage of flagship BUET student competitions, seminars, and community developments for national readership.',
+        images: ['/picture/events/tbs/campus-reporting.jpg'],
+      },
     ],
   },
   {
     id: 'pb-academia',
+    slug: 'pb-academia',
     category: 'Work',
     role: 'Physics Mentor & Board Member',
     organization: 'PB Academia',
@@ -184,75 +199,273 @@ export const EXPERIENCES = [
     logo: '/picture/logo-pb-academia.jpg',
     logoAlt: 'PB Academia Logo',
     darkLogo: true,
+    about:
+      'PB Academia is a student-focused academic mentoring platform dedicated to strengthening STEM fundamentals, analytical problem-solving, and university admission readiness.',
     bullets: [
       'Mentored students in physics, strengthening analytical problem-solving and critical thinking.',
+    ],
+    events: [
+      {
+        id: 'pb-physics-mentorship',
+        title: 'Physics Mentorship & Problem-Solving Cohorts',
+        date: 'Jan – Dec 2026',
+        venue: 'PB Academia',
+        summary:
+          'Guided HSC and university-admission students through mechanics, electromagnetism, and analytical exam strategies.',
+        images: ['/picture/events/pb-academia/mentorship.jpg'],
+      },
     ],
   },
   // University Clubs & Societies
   {
     id: 'aipe',
+    slug: 'aipe',
     category: 'University Clubs',
     role: 'Event Coordinator',
     organization: 'AIPE (Association of Industrial & Production Engineering, BUET)',
     period: 'Jul 2026 – Present',
     logo: '/picture/logo-aipe.jpg',
     logoAlt: 'AIPE BUET Logo',
+    about:
+      'The Association of Industrial & Production Engineering (AIPE) is the official departmental society of IPE, BUET — uniting students, alumni, and industry leaders through national competitions, seminars, and corporate collaborations.',
     bullets: [
       'Coordinated flagship campus activations including ISCEA, The BizzSeminar, and La Casa De IPE.',
       'Managed corporate sponsorships with PRAN-RFL Group, Nestlé, Mbrella, and Concord Group.',
     ],
+    events: [
+      {
+        id: 'ipe-fiesta-2026',
+        title: 'IPE Fiesta 2026',
+        date: 'Jan 14–26, 2026',
+        venue: 'BUET Campus (Title Sponsor: BSRM)',
+        summary:
+          'Multi-day inter-university flagship festival featuring Lean Sprint 3.0, CAD Crosshairs 3.0, Innovatia 2.0, Excelsior 1.0, Corporate Connect, and Cultural Night.',
+        images: [
+          '/picture/events/aipe/ipe-fiesta-2026.jpg',
+          '/picture/gallery/photo-37.webp',
+          '/picture/gallery/photo-46.webp',
+        ],
+      },
+      {
+        id: 'bizzseminar-2026',
+        title: 'The BizzSeminar & Case Competition',
+        date: 'Jul 2026',
+        venue: 'BUET Auditorium & IPE Seminar Room',
+        summary:
+          'Flagship business seminar paired with a two-round business case competition bridging engineering students with corporate strategy.',
+        images: [
+          '/picture/gallery/photo-54.webp',
+          '/picture/gallery/photo-58.webp',
+        ],
+      },
+      {
+        id: 'la-casa-de-ipe',
+        title: 'La Casa De IPE',
+        date: 'Jul–Aug 2026',
+        venue: 'Dept. of IPE, BUET',
+        summary:
+          'Signature themed departmental reception and interactive campus activation celebrating departmental culture and community.',
+        images: [
+          '/picture/gallery/photo-55.webp',
+          '/picture/gallery/photo-52.webp',
+          '/picture/gallery/photo-60.webp',
+          '/picture/gallery/photo-62.webp',
+        ],
+      },
+      {
+        id: 'iscea-corporate-activations',
+        title: 'ISCEA & Corporate Sponsorship Activations',
+        date: '2026',
+        venue: 'BUET',
+        summary:
+          'Supply chain sessions and corporate collaborations managed with PRAN-RFL Group, Nestlé, Mbrella, and Concord Group.',
+        images: [
+          '/picture/gallery/photo-49.webp',
+          '/picture/gallery/photo-57.webp',
+          '/picture/gallery/photo-61.webp',
+        ],
+      },
+    ],
   },
   {
     id: 'bcc',
+    slug: 'bcc',
     category: 'University Clubs',
     role: 'Executive of Event Management',
     organization: 'BUET Career Club',
     period: 'Aug 2026 – Present',
     logo: '/picture/logo-bcc.jpg',
     logoAlt: 'BUET Career Club Logo',
+    about:
+      'BUET Career Club is BUET’s premier career-readiness and corporate-engagement organization, empowering undergraduates through seminars, webinars, and flagship national competitions.',
     bullets: [
       'Coordinated campus activations across 11 seminars and 3 webinars.',
+    ],
+    events: [
+      {
+        id: 'bcc-seminars',
+        title: 'On-Campus Career Seminar Series (11 Seminars)',
+        date: '2026',
+        venue: 'BUET Campus',
+        summary:
+          'Interactive sessions on corporate readiness, CV/interview mastery, and industry leadership for BUET undergraduates.',
+        images: [
+          '/picture/gallery/photo-47.webp',
+          '/picture/gallery/photo-51.webp',
+          '/picture/gallery/photo-63.webp',
+        ],
+      },
+      {
+        id: 'bcc-webinars',
+        title: 'Virtual Career Webinars (3 Webinars)',
+        date: '2026',
+        venue: 'Online',
+        summary:
+          'Live interactive panels bridging BUET students directly with corporate mentors and global alumni.',
+        images: ['/picture/gallery/photo-64.webp'],
+      },
+      {
+        id: 'bcc-hult-prize',
+        title: 'Hult Prize at BUET & Flagship Activations',
+        date: '2026',
+        venue: 'BUET',
+        summary:
+          'Campus-wide social entrepreneurship and career development showcases uniting student innovators.',
+        images: [
+          '/picture/gallery/photo-31.webp',
+          '/picture/gallery/photo-29.webp',
+          '/picture/gallery/photo-33.webp',
+          '/picture/gallery/photo-27.webp',
+        ],
+      },
     ],
   },
   {
     id: 'edc',
+    slug: 'edc',
     category: 'University Clubs',
     role: 'Executive Member',
     organization: 'BUET Entrepreneurship Development Club (EDC)',
     period: 'Dec 2026 – Present',
     logo: '/picture/logo-edc.jpg',
     logoAlt: 'BUET EDC Logo',
+    about:
+      'BUET Entrepreneurship Development Club (BUET EDC) fosters startup culture, business acumen, and venture creation across BUET’s 330+ active club members and 1,000+ alumni and founder network.',
     bullets: [
       'Part of the core coordinating team for flagship events including EDC Talk and entrepreneurship seminars.',
+    ],
+    events: [
+      {
+        id: 'edc-talk',
+        title: 'EDC Talk & Founder Seminars',
+        date: '2026',
+        venue: 'BUET',
+        summary:
+          'Speaker sessions connecting BUET’s 330+ active club members and 1,000+ network directly with startup founders and business leaders.',
+        images: [
+          '/picture/gallery/photo-44.webp',
+          '/picture/gallery/photo-65.webp',
+          '/picture/gallery/photo-66.webp',
+        ],
+      },
+      {
+        id: 'innovista-2026',
+        title: 'Innovista 2026',
+        date: 'Jan 2026',
+        venue: 'BUET',
+        summary:
+          'Inter-university innovation and ideation challenge fostering scalable, impact-driven ventures.',
+        images: ['/picture/gallery/photo-05.webp', '/picture/gallery/photo-07.webp'],
+      },
+      {
+        id: 'pioneros',
+        title: 'Pioneros',
+        date: 'Flagship Series',
+        venue: 'BUET',
+        summary:
+          'BUET EDC’s signature inter-university industry-based business case competition.',
+        images: ['/picture/events/edc/pioneros.jpg'],
+      },
     ],
   },
   {
     id: 'ieom',
+    slug: 'ieom',
     category: 'University Clubs',
     role: 'Associate of Sponsorship',
     organization: 'IEOM BUET Students Chapter',
     period: 'Jul 2026 – Present',
     logo: '/picture/logo-ieom.jpg',
     logoAlt: 'IEOM BUET Student Chapter Logo',
+    about:
+      'The Industrial Engineering and Operations Management (IEOM) BUET Students Chapter advances engineering research, operations excellence, and technical skill-building.',
     bullets: [
       'Coordinated sponsorships and activations for academic events including "Research Spark".',
+    ],
+    events: [
+      {
+        id: 'research-spark-2026',
+        title: 'Research Spark: 3-Minute Thesis (3MT) 2026',
+        date: 'Apr 3, 2026',
+        venue: 'BUET Auditorium Seminar Room',
+        summary:
+          'Inter-university rapid research pitch competition (3 minutes, 1 static slide) celebrating impactful engineering research.',
+        images: ['/picture/events/ieom/research-spark-2026.jpg'],
+      },
+      {
+        id: 'ieom-workshops',
+        title: 'Technical Workshops & Industry Webinars',
+        date: '2026',
+        venue: 'BUET',
+        summary:
+          'Hands-on sessions covering CAD, operations management, ergonomics, and supply chain systems.',
+        images: [
+          '/picture/gallery/photo-09.webp',
+          '/picture/gallery/photo-11.webp',
+          '/picture/gallery/photo-56.webp',
+        ],
+      },
     ],
   },
   // External & Social Impact
   {
     id: 'biin',
+    slug: 'biin',
     category: 'External & Social',
     role: 'Campus Ambassador',
     organization: 'Bangladesh ICT & Innovation Network (BIIN)',
     period: 'Jan 2026 – Present',
     logo: '/picture/logo-biin.jpg',
     logoAlt: 'BIIN Logo',
+    about:
+      'Bangladesh ICT & Innovation Network (BIIN) is a national platform recognizing and accelerating technology innovators, startups, and student builders across Bangladesh.',
     bullets: [
       'Led the Facebook Group Project and coordinated campus activations with student clubs.',
+    ],
+    events: [
+      {
+        id: 'biin-awards',
+        title: 'Bangladesh ICT & Innovation Awards (2025 & 2026)',
+        date: '2025 & 2026',
+        venue: 'National Platform',
+        summary:
+          'Prestigious nationwide platform recognizing tech innovators across Student, Industrial, Consumer, Business, and Public Sector categories.',
+        images: ['/picture/events/biin/ict-innovation-awards.jpg'],
+      },
+      {
+        id: 'biin-campus-activations',
+        title: 'Campus Activations & Facebook Group Project',
+        date: '2026',
+        venue: 'Nationwide',
+        summary:
+          'Coordinated student club partnerships and digital community engagement across universities.',
+        images: ['/picture/events/biin/campus-activations.jpg'],
+      },
     ],
   },
   {
     id: 'aspire',
+    slug: 'aspire',
     category: 'External & Social',
     role: 'Development Executive – Joint Convener',
     organization: 'Aspire Bangladesh',
@@ -260,20 +473,74 @@ export const EXPERIENCES = [
     logo: '/picture/logo-aspire.jpg',
     logoAlt: 'Aspire Bangladesh Logo',
     darkLogo: true,
+    about:
+      'Aspire Bangladesh is a youth-led development organization operating across 66 partner universities to nurture leadership, civic innovation, and social welfare.',
     bullets: [
       'Assisting and running youth development operations under Team Buriganga.',
+    ],
+    events: [
+      {
+        id: 'aspire-team-buriganga',
+        title: 'Team Buriganga Youth Operations',
+        date: '2026',
+        venue: 'Dhaka',
+        summary:
+          'Regional youth engagement, operational execution, and community impact drives across Dhaka.',
+        images: ['/picture/events/aspire/team-buriganga.jpg'],
+      },
+      {
+        id: 'aspire-innovation-challenge',
+        title: 'National Youth Innovation Challenge & Civic Hackathon',
+        date: 'Youth Development Wing',
+        venue: '66 Partner Universities',
+        summary:
+          'Team-based innovation competitions solving real-world civic and sustainability challenges across 66 partner universities.',
+        images: ['/picture/events/aspire/youth-programs.jpg'],
+      },
+      {
+        id: 'aspire-axiom-marathon',
+        title: 'Axiom Leadership Camp & Aspire Youth Marathon',
+        date: 'Youth Development & Social Welfare Wings',
+        venue: 'Bangladesh',
+        summary:
+          'Leadership capacity-building camps and youth community initiatives.',
+        images: ['/picture/events/aspire/axiom-leadership-camp.jpg'],
+      },
     ],
   },
   {
     id: 'dt-bondhutto',
+    slug: 'dui-takar-bondhutto',
     category: 'External & Social',
     role: 'Founder & President',
     organization: 'Dui Takar Bondhutto',
     period: 'Mar 2022 – Mar 2026',
     logo: '/picture/logo-dui-takar-bondhutto.jpg',
     logoAlt: 'Dui Takar Bondhutto Logo',
+    about:
+      'Dui Takar Bondhutto is a grassroots student-led social welfare initiative built on the belief that small collective contributions create meaningful community impact.',
     bullets: [
       'Organized 4 food donation drives in Dhaka and multiple community outreach programs in Pabna.',
+    ],
+    events: [
+      {
+        id: 'dtb-dhaka-drives',
+        title: 'Dhaka Food Donation Drives (4 Programs)',
+        date: '2022–2026',
+        venue: 'Dhaka',
+        summary:
+          'Student-led meal and essential food distribution programs supporting underserved communities across Dhaka.',
+        images: ['/picture/events/dui-takar-bondhutto/dhaka-food-drives.jpg'],
+      },
+      {
+        id: 'dtb-pabna-outreach',
+        title: 'Pabna Community Outreach Programs',
+        date: '2022–2026',
+        venue: 'Pabna',
+        summary:
+          'Localized grassroots welfare and seasonal support initiatives serving families in Pabna.',
+        images: ['/picture/events/dui-takar-bondhutto/pabna-outreach.jpg'],
+      },
     ],
   },
 ];

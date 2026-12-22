@@ -1,5 +1,6 @@
 node_modules/
 dist/
+picture/
 .env
 .env.local
 .DS_Store
